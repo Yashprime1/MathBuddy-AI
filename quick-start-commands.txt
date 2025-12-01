@@ -1,0 +1,26 @@
+# IMPORTANT: Always activate the virtual environment first!
+# source venv/bin/activate
+
+# 1. Setup (if not already done)
+python -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+
+# 2. Set API key
+export GOOGLE_API_KEY="your-key-here"
+
+# 3. Run demo (make sure venv is activated!)
+source venv/bin/activate
+python main.py --mode demo
+
+# 4. Run API (in one terminal - activate venv first!)
+source venv/bin/activate
+python main.py --mode api
+
+# 5. Run frontend (in another terminal - activate venv first!)
+source venv/bin/activate
+python main.py --mode frontend
+
+# 6. Run evaluation (activate venv first!)
+source venv/bin/activate
+python main.py --mode evaluate
